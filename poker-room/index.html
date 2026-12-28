@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Set up Poker Room on Apple TV, join on your phone, practise with a bot and get help with turn alerts, the next hand and chip totals.">
+  <title>Poker Room support · FieryBee Studios</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect fill='%23091521' width='64' height='64' rx='13'/%3E%3Cpath fill='%23efc578' d='M32 7C26 18 10 26 10 38C10 49 22 51 29 44L25 56H39L35 44C42 51 54 49 54 38C54 26 38 18 32 7Z'/%3E%3C/svg%3E">
+  <style>
+    :root {
+      --night:#091521; --paper:#fffaf0; --gold:#efc578; --mint:#8af1cf;
+      --copy:#d1e0e3; --muted:#b1c6cb; --line:#304852; --felt:#103b38;
+      color-scheme:dark; background:var(--night); color:var(--paper);
+      font:100%/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif
+    }
+    * { box-sizing:border-box }
+    body { margin:0; background:radial-gradient(ellipse 75% 28rem at 78% 8rem,#10403c70,transparent) }
+    a { color:var(--mint); text-underline-offset:.22em; text-decoration-thickness:1px; overflow-wrap:anywhere }
+    a:hover { color:var(--paper) }
+    :focus-visible { outline:3px solid var(--gold); outline-offset:5px; border-radius:3px }
+    .skip { position:absolute; top:.8rem; left:1rem; padding:.5rem 1rem; background:var(--night); transform:translateY(-180%) }
+    .skip:focus { transform:none }
+    header,main,footer { width:min(62rem,90%); margin:auto }
+    header,nav,.brand,footer { display:flex; align-items:center; flex-wrap:wrap; gap:1.5rem }
+    header,footer { justify-content:space-between }
+    header { padding:1rem 0; border-bottom:1px solid var(--line) }
+    header a { display:flex; align-items:center; min-height:2.75rem; color:var(--copy); font-weight:600; text-decoration:none }
+    .brand { gap:.65rem; color:var(--paper); letter-spacing:-.02em; font-size:1.1rem }
+    .brand svg { width:1.65rem; height:1.65rem; fill:var(--gold) }
+    nav a[aria-current] { color:var(--gold); text-decoration:underline; text-underline-offset:.48em }
+    .intro { display:flex; align-items:center; justify-content:space-between; gap:1.25rem; padding:clamp(2.4rem,6vw,4.7rem) 0 2.8rem }
+    .art { flex:none; width:26%; height:auto }
+    .eyebrow { color:var(--gold); text-transform:uppercase; letter-spacing:.16em; font-size:.8rem; line-height:1.5; font-weight:700 }
+    h1,h2 { font-family:Georgia,"Times New Roman",serif; font-weight:500; letter-spacing:-.035em; text-wrap:balance; margin:0; line-height:1.14 }
+    h1 { font-size:clamp(2.65rem,5.9vw,4.45rem); margin:.6rem 0 1rem }
+    h2 { font-size:clamp(1.85rem,3.7vw,2.6rem); margin-bottom:1rem }
+    p { color:var(--copy); font-size:1.09rem; margin:0; max-width:70ch }
+    p+p { margin-top:.85rem }
+    strong { color:var(--paper); font-weight:650 }
+    .lead { font-size:clamp(1.15rem,2.5vw,1.35rem); line-height:1.55; max-width:48ch }
+    .fine,footer p { font-size:.94rem; color:var(--muted) }
+    .body { border-top:1px solid var(--line) }
+    section { max-width:49rem; margin:auto; padding:2.4rem 0 }
+    section+section { border-top:1px solid var(--line) }
+    .contact { max-width:none; border:1px solid #36615c; background:linear-gradient(110deg,#113933,#102333); border-radius:1rem; padding:2.2rem max(5%,calc((100% - 49rem)/2)); margin:.8rem 0 }
+    .mail { display:inline-block; padding:.5rem 0; font-size:1.18rem; font-weight:650 }
+    footer { padding:1.75rem 0 2.8rem; gap:1rem }
+    footer a { font-size:.95rem }
+    ol { padding:0; margin:1.5rem 0; list-style:none; counter-reset:step }
+    li { position:relative; padding-left:3.75rem; counter-increment:step }
+    li+li { margin-top:1.65rem }
+    li::before { content:counter(step); position:absolute; left:0; top:.08rem; width:2.55rem; height:2.55rem; display:grid; place-items:center; border-radius:50%; color:var(--gold); background:var(--felt); border:1px solid #47726b; font:600 1.3rem Georgia,serif }
+    h3 { font-size:1.25rem; line-height:1.35; margin:.2rem 0 .4rem }
+    details { border-bottom:1px solid var(--line) }
+    details:last-child { border:0 }
+    details p:last-child { padding-bottom:1.4rem }
+    summary { cursor:pointer; font-size:1.15rem; font-weight:650; padding:1.25rem 0; display:flex; align-items:center; justify-content:space-between; gap:1rem; line-height:1.4 }
+    summary::-webkit-details-marker { display:none }
+    summary::after { content:"+"; color:var(--gold); font-size:1.65rem; font-weight:400; line-height:1 }
+    summary:hover,details[open] summary { color:var(--gold) }
+    details[open] summary::after { content:"−" }
+    @media (max-width:44rem) {
+      .art { display:none }
+      .intro { padding:2.25rem 0 }
+      section { padding:2rem 0 }
+      nav { gap:1.2rem }
+      header { gap:.25rem 1rem }
+    }
+    @media (max-width:25rem) {
+      header { flex-direction:column; align-items:flex-start; gap:0; padding:.65rem 0 }
+      .mail { font-size:1rem }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <a class="brand" href="https://fierybeestudios.com/">
+      <svg aria-hidden="true" viewBox="0 0 64 64"><path d="M32 3C26 16 7 25 7 39C7 52 21 54 29 45L24 60H40L35 45C43 54 57 52 57 39C57 25 38 16 32 3Z"/></svg>
+      FieryBee Studios
+    </a>
+    <nav aria-label="Poker Room">
+      <a href="https://fierybeestudios.com/poker-room/" aria-current="page">Support</a>
+      <a href="https://fierybeestudios.com/poker-room/privacy/">Privacy</a>
+    </nav>
+  </header>
+  <main id="main">
+    <div class="intro">
+      <div>
+        <p class="eyebrow">Poker Room &nbsp; · &nbsp; Apple TV</p>
+        <h1>Poker Room support</h1>
+        <p class="lead">Play Texas Hold’em with the table on Apple TV and your two cards on your phone. Here’s how to join, practise with a bot and get help during a game.</p>
+
+      </div>
+      <svg class="art" aria-hidden="true" viewBox="0 0 264 210" fill="none">
+        <defs>
+          <linearGradient id="paper" x2="0" y2="1">
+            <stop stop-color="#fffefa"/><stop offset="1" stop-color="#f5e9cb"/>
+          </linearGradient>
+          <g id="ace">
+            <rect width="114" height="156" rx="11" fill="url(#paper)" stroke="#d3b37b" stroke-width="2"/>
+            <path d="M9 29L16 10L23 29M12 23H20M91 127L98 146L105 127M94 133H102" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>
+          </g>
+        </defs>
+        <ellipse cx="135" cy="181" rx="112" ry="11" fill="#020e18" opacity=".36"/>
+        <g transform="translate(58 15) rotate(12 57 78)" color="#b12d44">
+          <use href="#ace"/>
+          <path d="M57 117L17 72Q4 52 23 43Q44 34 57 55Q70 34 91 43Q110 52 97 72Z" fill="currentColor"/>
+        </g>
+        <g transform="translate(116 27) rotate(-11 57 78)" color="#102333">
+          <use href="#ace"/>
+          <path d="M57 37C48 55 22 63 22 85C22 102 40 108 53 96L47 117H67L61 96C74 108 92 102 92 85C92 63 66 55 57 37Z" fill="currentColor"/>
+          <path d="M57 61L65 77L57 93L49 77Z" fill="#efc578"/>
+        </g>
+        <g transform="translate(66 151) rotate(-16)">
+          <circle r="35" fill="#091521" stroke="#efc578" stroke-width="2"/>
+          <circle r="30" fill="#0b6757" stroke="#fffaf0" stroke-width="7" stroke-dasharray="10 13.56"/>
+          <circle r="21" stroke="#efc578" stroke-width="2"/>
+          <path d="M0 -14L9 0L0 14L-9 0Z" fill="#efc578"/>
+        </g>
+      </svg>
+    </div>
+    <div class="body">
+      <section>
+        <h2>Deal your first hand</h2>
+        <ol>
+          <li>
+            <h3>Open Poker Room on Apple TV</h3>
+            <p>Connect the TV and phones to the same trusted home network. The TV can use Ethernet. Allow local network access if prompted and leave the game open on the TV.</p>
+          </li>
+          <li>
+            <h3>Take a seat on your phone</h3>
+            <p>Scan the TV’s QR code with your phone camera and open the link in your browser. Enter a nickname and tap <strong>Join table</strong>. Each person needs their own phone. There’s no account or phone app to install.</p>
+          </li>
+          <li>
+            <h3>Get everyone ready</h3>
+            <p>You need at least two seats to play. Playing on your own? Choose <strong>Add bot</strong> on the TV. Tap <strong>Ready to play</strong> on each phone. The final tap deals the cards.</p>
+          </li>
+        </ol>
+        <p class="fine">Poker Room is a simulated card game for up to eight seats. All chips and repeat buy-ins are free and have no cash value. There are no prizes.</p>
+      </section>
+      <section>
+        <h2>Help at the table</h2>
+        <details open>
+          <summary>My phone won’t connect</summary>
+          <p>Check that the phone is on home Wi-Fi. A guest network may stop devices from reaching each other. If you can’t scan the code, type the full address shown on the TV into your browser, including the port number. Enter the six digits from the TV on the join screen.</p>
+          <p>If the game is already running, choose <strong>Join</strong> or <strong>Rejoin</strong> on the TV to see the code. After an app update, scan the current QR code again.</p>
+        </details>
+        <details>
+          <summary>How do I see my cards and learn the hands?</summary>
+          <p>Hold the cards on your phone for a quick look, or tap <strong>Show cards</strong>. Tap <strong>Hand guide</strong> to see hand rankings and <strong>How to play</strong> for the rules. Choose <strong>Explain my hand</strong> to see how your own cards fit.</p>
+        </details>
+        <details>
+          <summary>Whose turn is it?</summary>
+          <p>The TV shows who acts next. The active phone says <strong>Your turn</strong>. Each player has 60 seconds in total per hand, shared across their turns. The clock pauses when another player acts. Reading the guide still uses your time when it’s your turn.</p>
+          <p>At zero the game checks if it’s free to do so and folds if there’s a bet to call.</p>
+        </details>
+        <details>
+          <summary>Why can’t I hear or feel an alert?</summary>
+          <p>Keep your phone awake with the game page visible. Tap the bell to test or change alerts on that phone. Check the volume if you use sound. Safari on iPhone uses sound. Browsers that offer vibration can also buzz.</p>
+          <p>One alert means it’s your turn. Two mean it’s time to confirm the next hand. Alerts work on the open game page only.</p>
+        </details>
+        <details>
+          <summary>How do we start the next hand?</summary>
+          <p>Choose <strong>Ready for next hand</strong> on each phone. If you chose <strong>Not yet</strong>, tap Ready at the bottom of the page. A player who has run out of chips can confirm a free buy-in. Bots are always ready.</p>
+          <p>Check the TV for anyone still deciding. If the summary is open, select <strong>Back to table</strong>. The dealer moves automatically.</p>
+        </details>
+        <details>
+          <summary>Someone disconnected or left</summary>
+          <p>Reopen the link in the same browser on the same phone to reconnect to a seat. If a player has left during a hand, the host can choose <strong>Seats</strong> and confirm <strong>Fold for player</strong> on that person’s turn.</p>
+          <p>Between hands, choose <strong>Seats</strong> and <strong>Remove</strong> to free the seat. The player’s chip totals stay in the summary.</p>
+        </details>
+        <details>
+          <summary>How do I keep the results?</summary>
+          <p>Between hands choose <strong>Summary</strong> on the TV. On a phone, tap <strong>Copy results</strong> and paste them into a note. Results include names, buy-ins and chip totals, so ask before sharing them.</p>
+          <p>Save the results before you choose <strong>New room</strong> or quit the TV app. Both clear the game from the TV.</p>
+        </details>
+      </section>
+      <section class="contact">
+        <h2>Still need help?</h2>
+        <p>Email FieryBee Studios with the step that went wrong, the message you saw and which phone browser you used. Leave out names, cards, room codes and network addresses.</p>
+        <a class="mail" href="mailto:fierybeestudios@gmail.com?subject=Poker%20Room%20support">fierybeestudios@gmail.com</a>
+      </section>
+    </div>
+  </main>
+  <footer>
+    <p>For website privacy, select <strong>Website privacy</strong> on the <a href="https://fierybeestudios.com/">FieryBee Studios home page</a>.</p>
+    <a href="https://fierybeestudios.com/poker-room/privacy/">Poker Room privacy policy</a>
+  </footer>
+</body>
+</html>
