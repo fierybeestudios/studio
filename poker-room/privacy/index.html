@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="How Poker Room handles names, cards, local network traffic and saved settings on Apple TV and phones. Learn how to clear a session.">
+  <title>Poker Room privacy policy · FieryBee Studios</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect fill='%23091521' width='64' height='64' rx='13'/%3E%3Cpath fill='%23efc578' d='M32 7C26 18 10 26 10 38C10 49 22 51 29 44L25 56H39L35 44C42 51 54 49 54 38C54 26 38 18 32 7Z'/%3E%3C/svg%3E">
+  <style>
+    :root {
+      --night:#091521; --paper:#fffaf0; --gold:#efc578; --mint:#8af1cf;
+      --copy:#d1e0e3; --muted:#b1c6cb; --line:#304852; --felt:#103b38;
+      color-scheme:dark; background:var(--night); color:var(--paper);
+      font:100%/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif
+    }
+    * { box-sizing:border-box }
+    body { margin:0; background:radial-gradient(ellipse 75% 28rem at 78% 8rem,#10403c70,transparent) }
+    a { color:var(--mint); text-underline-offset:.22em; text-decoration-thickness:1px; overflow-wrap:anywhere }
+    a:hover { color:var(--paper) }
+    :focus-visible { outline:3px solid var(--gold); outline-offset:5px; border-radius:3px }
+    .skip { position:absolute; top:.8rem; left:1rem; padding:.5rem 1rem; background:var(--night); transform:translateY(-180%) }
+    .skip:focus { transform:none }
+    header,main,footer { width:min(62rem,90%); margin:auto }
+    header,nav,.brand,footer { display:flex; align-items:center; flex-wrap:wrap; gap:1.5rem }
+    header,footer { justify-content:space-between }
+    header { padding:1rem 0; border-bottom:1px solid var(--line) }
+    header a { display:flex; align-items:center; min-height:2.75rem; color:var(--copy); font-weight:600; text-decoration:none }
+    .brand { gap:.65rem; color:var(--paper); letter-spacing:-.02em; font-size:1.1rem }
+    .brand svg { width:1.65rem; height:1.65rem; fill:var(--gold) }
+    nav a[aria-current] { color:var(--gold); text-decoration:underline; text-underline-offset:.48em }
+    .intro { display:flex; align-items:center; justify-content:space-between; gap:1.25rem; padding:clamp(2.4rem,6vw,4.7rem) 0 2.8rem }
+    .art { flex:none; width:26%; height:auto }
+    .eyebrow { color:var(--gold); text-transform:uppercase; letter-spacing:.16em; font-size:.8rem; line-height:1.5; font-weight:700 }
+    h1,h2 { font-family:Georgia,"Times New Roman",serif; font-weight:500; letter-spacing:-.035em; text-wrap:balance; margin:0; line-height:1.14 }
+    h1 { font-size:clamp(2.65rem,5.9vw,4.45rem); margin:.6rem 0 1rem }
+    h2 { font-size:clamp(1.85rem,3.7vw,2.6rem); margin-bottom:1rem }
+    p { color:var(--copy); font-size:1.09rem; margin:0; max-width:70ch }
+    p+p { margin-top:.85rem }
+    strong { color:var(--paper); font-weight:650 }
+    .lead { font-size:clamp(1.15rem,2.5vw,1.35rem); line-height:1.55; max-width:48ch }
+    .fine,footer p { font-size:.94rem; color:var(--muted) }
+    .body { border-top:1px solid var(--line) }
+    section { max-width:49rem; margin:auto; padding:2.4rem 0 }
+    section+section { border-top:1px solid var(--line) }
+    .contact { max-width:none; border:1px solid #36615c; background:linear-gradient(110deg,#113933,#102333); border-radius:1rem; padding:2.2rem max(5%,calc((100% - 49rem)/2)); margin:.8rem 0 }
+    .mail { display:inline-block; padding:.5rem 0; font-size:1.18rem; font-weight:650 }
+    footer { padding:1.75rem 0 2.8rem; gap:1rem }
+    footer a { font-size:.95rem }
+
+    @media (max-width:44rem) {
+      .art { display:none }
+      .intro { padding:2.25rem 0 }
+      section { padding:2rem 0 }
+      nav { gap:1.2rem }
+      header { gap:.25rem 1rem }
+    }
+    @media (max-width:25rem) {
+      header { flex-direction:column; align-items:flex-start; gap:0; padding:.65rem 0 }
+      .mail { font-size:1rem }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <a class="brand" href="https://fierybeestudios.com/">
+      <svg aria-hidden="true" viewBox="0 0 64 64"><path d="M32 3C26 16 7 25 7 39C7 52 21 54 29 45L24 60H40L35 45C43 54 57 52 57 39C57 25 38 16 32 3Z"/></svg>
+      FieryBee Studios
+    </a>
+    <nav aria-label="Poker Room">
+      <a href="https://fierybeestudios.com/poker-room/">Support</a>
+      <a href="https://fierybeestudios.com/poker-room/privacy/" aria-current="page">Privacy</a>
+    </nav>
+  </header>
+  <main id="main">
+    <div class="intro">
+      <div>
+        <p class="eyebrow">Poker Room &nbsp; · &nbsp; Apple TV</p>
+        <h1>Privacy policy</h1>
+        <p class="lead">Your Apple TV runs the table. The game keeps play on your home network, and FieryBee Studios never receives your hands or results through the app.</p>
+        <p class="fine">Last updated 28 December 2026</p>
+      </div>
+      <svg class="art" aria-hidden="true" viewBox="0 0 264 210" fill="none">
+        <defs>
+          <linearGradient id="paper" x2="0" y2="1">
+            <stop stop-color="#fffefa"/><stop offset="1" stop-color="#f5e9cb"/>
+          </linearGradient>
+          <g id="ace">
+            <rect width="114" height="156" rx="11" fill="url(#paper)" stroke="#d3b37b" stroke-width="2"/>
+            <path d="M9 29L16 10L23 29M12 23H20M91 127L98 146L105 127M94 133H102" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>
+          </g>
+        </defs>
+        <ellipse cx="135" cy="181" rx="112" ry="11" fill="#020e18" opacity=".36"/>
+        <g transform="translate(58 15) rotate(12 57 78)" color="#b12d44">
+          <use href="#ace"/>
+          <path d="M57 117L17 72Q4 52 23 43Q44 34 57 55Q70 34 91 43Q110 52 97 72Z" fill="currentColor"/>
+        </g>
+        <g transform="translate(116 27) rotate(-11 57 78)" color="#102333">
+          <use href="#ace"/>
+          <path d="M57 37C48 55 22 63 22 85C22 102 40 108 53 96L47 117H67L61 96C74 108 92 102 92 85C92 63 66 55 57 37Z" fill="currentColor"/>
+          <path d="M57 61L65 77L57 93L49 77Z" fill="#efc578"/>
+        </g>
+        <g transform="translate(66 151) rotate(-16)">
+          <circle r="35" fill="#091521" stroke="#efc578" stroke-width="2"/>
+          <circle r="30" fill="#0b6757" stroke="#fffaf0" stroke-width="7" stroke-dasharray="10 13.56"/>
+          <circle r="21" stroke="#efc578" stroke-width="2"/>
+          <path d="M0 -14L9 0L0 14L-9 0Z" fill="#efc578"/>
+        </g>
+      </svg>
+    </div>
+    <div class="body">
+      <section>
+        <h2>Who sees your game?</h2>
+        <p>FieryBee Studios makes Poker Room for Apple TV. This policy covers the TV app and the phone controls you open from the TV’s QR code. You can play without an account.</p>
+        <p>The app uses your local network to send each phone its cards and receive moves. Choose a nickname you’re happy to show the other players. Everyone at the table can see names, bets, actions, chip balances and results. Hands still in play are shown at showdown.</p>
+        <p>The connection between the TV and phones uses unencrypted HTTP. Someone monitoring that network could see the traffic, including private cards. Use a trusted home network and keep the table address and room code private.</p>
+      </section>
+      <section>
+        <h2>What your devices remember</h2>
+        <p><strong>On Apple TV</strong>, the current room, player names, cards, moves and chip history stay in memory while the game runs. Choose <strong>New room</strong> or quit the app to clear the session. The TV remembers your sound preference between games.</p>
+        <p><strong>On your phone</strong>, the browser can save your nickname, room code and a random key that lets you reconnect to your seat. It can also remember your sound and vibration choices. These details may stay after a game ends.</p>
+        <p>To remove them, clear the site data for the table’s local address in your browser settings. Wait until the game ends so you don’t lose access to your seat.</p>
+      </section>
+      <section>
+        <h2>Copies and sharing</h2>
+        <p>Players can use <strong>Copy results</strong> to put a summary on their phone’s clipboard. It includes player names, buy-ins and chip totals. Private cards and seat keys are excluded. If you paste or share a copy, it stays wherever you save it. Starting a new room won’t erase copies.</p>
+        <p>FieryBee Studios does not collect game data, track players or show adverts. The game has no third-party analytics or cloud backup.</p>
+      </section>
+      <section>
+        <h2>Visiting this website</h2>
+        <p>This policy and the <a href="https://fierybeestudios.com/poker-room/">support page</a> are public web pages hosted on GitHub Pages. When you visit them, GitHub receives ordinary web request information, including your IP address. The policy QR code on the TV contains only the public web address.</p>
+        <p>The phone controls for a game come directly from your Apple TV. Opening the game does not require visiting this website.</p>
+      </section>
+      <section class="contact">
+        <h2>Privacy questions</h2>
+        <p>If you email FieryBee Studios, we receive your email address, message and any attachments so we can respond. Please leave out player names, private cards, room codes and network addresses. You can use the same address to ask us to delete your correspondence.</p>
+        <a class="mail" href="mailto:fierybeestudios@gmail.com?subject=Poker%20Room%20privacy">fierybeestudios@gmail.com</a>
+      </section>
+    </div>
+  </main>
+  <footer>
+    <p>For website privacy, select <strong>Website privacy</strong> on the <a href="https://fierybeestudios.com/">FieryBee Studios home page</a>.</p>
+    <a href="https://fierybeestudios.com/poker-room/">Poker Room support</a>
+  </footer>
+</body>
+</html>
