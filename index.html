@@ -352,7 +352,7 @@ const titles = [
       'Meet Frank, the longest arm of the law on four very short legs. Draw a loop around the raccoons, then lift your thumb to make the arrest. Get an innocent cat inside the loop and you’ll have some explaining to do.',
       'Take on 200 puzzles across ten districts and see how little dog you can get away with. Hints are free. Spend 5 Biscuits to reveal a full solution, then view it again for free. Finished your rounds? Try Endless Patrol.'
     ],
-    facts: ['200 puzzles', '10 districts', 'Endless Patrol'], screens: [], stores: {}
+    facts: ['200 puzzles', '10 districts', 'Endless Patrol'], screens: [], stores: {apple:'https://apps.apple.com/gb/app/the-long-dog-of-the-law/id6852707408'}
   },
   {
     id: 'phrasefin', name: 'Phrasefin', kind: 'app', genre: 'Communication',
@@ -531,7 +531,7 @@ function showProject(item){
   openPanel(item.name,icon(item.kind)+item.genre+' · '+status(item),
     item.copy.map(p=>'<p>'+p+'</p>').join('')+
     '<div class="tags">'+item.facts.map(f=>'<span>'+f+'</span>').join('')+'</div>'+
-    '<div class="detail-actions">'+links(item).join('')+(item.id==='phrasefin'?'<a class="btn ghost" href="/cafe/">Try the café demo</a>':'')+(item.screens.length?galleryButton:'')+
+    '<div class="detail-actions">'+links(item).join('')+(item.id==='the-long-dog-of-the-law'?'<a class="btn ghost" href="/frank/">Play a free case</a>':'')+(item.id==='phrasefin'?'<a class="btn ghost" href="/cafe/">Try the café demo</a>':'')+(item.screens.length?galleryButton:'')+
     '<a class="btn ghost" href="mailto:'+email+'?subject='+encodeURIComponent('Enquiry about '+item.name)+'">'+icon('mail')+'Contact studio</a></div>'+extra,banner);
   $('[data-gallery]',panel)?.addEventListener('click',()=>openGallery(item));
 }
