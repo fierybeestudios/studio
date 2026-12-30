@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#fcf7ec">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Practise ordering coffee without speaking | Phrasefin café cards</title>
+<meta name="description" content="Make a free large-print latte order card. Practise three café questions and turn your replies towards the barista. No account or microphone needed.">
+<link rel="canonical" href="https://fierybeestudios.com/cafe/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="FieryBee Studios">
+<meta property="og:url" content="https://fierybeestudios.com/cafe/">
+<meta property="og:title" content="A latte, please. What’s next?">
+<meta property="og:description" content="Try Phrasefin’s free café cards. Pick your replies and show your order in large print.">
+<meta property="og:image" content="https://fierybeestudios.com/cafe/coffee.jpg">
+<meta property="og:image:alt" content="Phrasefin café cards. A red cup of coffee next to the words ‘A latte, please. What’s next?’">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="fin.png">
+<style>
+:root{--ink:#003b45;--accent:#b23210;--milk:#fcf7ec;--soft:#d9efe6;--dark:#003941;--sun:#ffe3ae;--line:#d7d6c9;--muted:#365b5e;--face:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--milk);color:var(--ink);font:1.0625rem/1.5 var(--face);-webkit-text-size-adjust:100%}
+button,a{color:inherit;touch-action:manipulation;text-underline-offset:.2em}
+button{border:0;cursor:pointer;font:inherit;background:none;padding:0}
+a{font-weight:650}
+h1,h2,p{margin:0}
+:focus-visible{outline:3px solid #1171c1;outline-offset:4px}
+.frame{max-width:1160px;width:89%;margin:auto}
+header,footer,.logo,.store,.bar,.pitch,.ctrl,.action,.pick,.brand{display:flex;align-items:center}
+header,footer,.bar,.pick,.pitch,.ctrl{justify-content:space-between}
+header{padding:22px 0;border-bottom:1px solid var(--line);gap:12px}
+.logo{gap:.5rem;font-size:1.5rem;letter-spacing:-.055em;font-weight:750;text-decoration:none}
+.logo img{width:42px;height:42px;border-radius:25%}
+.store,.action{font-size:1rem;font-weight:700;text-decoration:none;gap:.6em;justify-content:center;line-height:1.35;background:var(--ink);color:white;padding:14px 21px;border-radius:100px;text-align:center}
+.store svg,button svg{width:1.25em;height:1.25em;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+header .store{background:none;color:var(--ink);border:1.5px solid var(--ink);padding:11px 19px}
+.stage{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:6.7%;padding:clamp(44px,5vw,68px) 0}
+.intro{position:relative;min-width:0}
+h1{font-size:clamp(3.35rem,5.7vw,4.9rem);letter-spacing:-.074em;line-height:1.02;font-weight:760;text-wrap:balance}
+h1 em{font:italic bold 1.04em/1.09 Georgia,"Times New Roman",serif;color:var(--accent);display:block;letter-spacing:-.06em}
+.intro p{font-size:clamp(1.1rem,1.6vw,1.35rem);line-height:1.45;color:var(--muted);max-width:24em;margin-top:20px}
+.still{margin:30px 0 0;position:relative;width:100%;height:clamp(166px,15vw,209px);isolation:isolate}
+.table{position:absolute;bottom:0;left:0;right:6%;height:52%;border-radius:7px 7px 35px 35px;overflow:hidden;transform:rotate(-3deg);background-color:#f6efd9;background-image:linear-gradient(90deg,#3ca89938 50%,transparent 50%),linear-gradient(#3ca89938 50%,transparent 50%);background-size:40px 40px;mask-image:linear-gradient(to right,transparent,#000 6%,#000 91%,transparent)}
+.cup{position:absolute;height:94%;width:auto;left:9%;bottom:4%;filter:drop-shadow(0 11px 7px #97341124);transform:rotate(-5deg)}
+.bubble{position:absolute;left:51%;bottom:28%;padding:.52em .9em;border-radius:50px;background:white;font:italic bold clamp(1.15rem,2vw,1.55rem) Georgia,serif;transform:rotate(6deg);box-shadow:0 6px 20px #003b4512}
+.bubble:before{content:"";position:absolute;bottom:-9px;left:20px;border-right:20px solid transparent;border-top:16px solid white;transform:rotate(9deg)}
+.demo{position:relative;min-width:0;background:var(--dark);border-radius:32px;padding:clamp(23px,3.2vw,46px);color:white;box-shadow:0 12px 0 #e0decf;scroll-margin-top:12px}
+.bar{gap:8px;font-size:1rem;font-weight:640;color:#d0e6e1;flex-wrap:wrap}
+.bar span:first-child{display:flex;align-items:center;gap:.6rem}
+.bar svg{fill:none;stroke:var(--sun);width:26px;height:26px;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.steps{display:flex;gap:7px;margin:18px 0 29px}
+.steps i{height:5px;flex:1;background:#356168;border-radius:9px}
+.steps .current{background:#ff936d}
+.steps .done{background:#93dbc6}
+.demo h2{color:var(--milk);font-weight:690;font-size:clamp(1.7rem,2.75vw,2.28rem);letter-spacing:-.045em;line-height:1.14;margin-bottom:23px}
+.demo h2:focus{outline:none}
+.demo :focus-visible,dialog :focus-visible{outline-color:var(--sun)}
+.pick{width:100%;font-size:1.13rem;font-weight:670;color:var(--ink);text-align:left;gap:12px;padding:15px 19px;border-radius:15px;background:#effaf5;min-height:58px}
+.pick+.pick{margin-top:11px}
+.pick svg{width:19px;height:19px}
+.pick.selected{background:var(--sun)}
+@media(hover:hover){.pick:hover{background:var(--sun)}.action:hover,.store:hover{background:#075965;color:white}.ctrl button:hover{text-decoration:underline}}
+.pick:active{background:#89d8c1}
+.ctrl{margin-top:17px;min-height:44px;gap:.5em;flex-wrap:wrap}
+.ctrl button,.ctrl span{color:#deeee9;font-size:.96rem;display:flex;align-items:center;gap:.35rem;font-weight:580;min-height:44px}
+.ctrl span{font-weight:450}
+.ctrl span svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.8}
+.order{padding:23px;border-radius:16px;background:#fff7e8;color:var(--ink);font-size:clamp(1.45rem,2.25vw,1.8rem);line-height:1.26;font-weight:660;letter-spacing:-.03em;margin-bottom:18px}
+#show{background:var(--sun);justify-content:center}
+.pitch{gap:36px;border-top:1px solid var(--line);padding:39px 0}
+.pitch h2{font-size:clamp(1.75rem,3vw,2.3rem);line-height:1.14;letter-spacing:-.05em;margin-bottom:12px}
+.pitch p{color:var(--muted);max-width:42em}
+.buy{text-align:center;flex:none}
+.buy p{font-size:.92rem;margin-top:9px}
+footer{border-top:1px solid var(--line);padding:20px 0 32px;color:var(--muted);font-size:.9rem;gap:.8rem 1.6rem;flex-wrap:wrap}
+footer div{display:flex;gap:1.1rem;flex-wrap:wrap}
+footer a{padding:10px 0}
+dialog{border:0;padding:0;margin:0;max-width:none;max-height:none;width:100%;height:100dvh;background:var(--ink);color:var(--milk)}
+dialog::backdrop{background:var(--ink)}
+body:has(dialog[open]){overflow:hidden}
+.big{min-height:100%;display:flex;flex-direction:column;gap:28px;padding:clamp(20px,5vw,72px);padding-bottom:max(env(safe-area-inset-bottom),24px)}
+.big p{margin:auto;text-align:center;font-size:clamp(1.9rem,min(8.8vw,8.4vh),6.5rem);max-width:19em;letter-spacing:-.04em;line-height:1.22;font-weight:700;overflow-wrap:anywhere}
+.big p.turned{transform:rotate(180deg)}
+.tools{display:flex;justify-content:center;flex-wrap:wrap;gap:14px}
+.tools button{background:var(--milk);color:var(--ink);min-height:52px;min-width:115px}
+.tools button:first-child{background:var(--sun)}
+@media(max-width:940px){.stage{gap:4%}h1{font-size:5.9vw}.bubble{left:53%}.cup{left:1%}.pick{font-size:1.07rem}.pitch{gap:24px}}
+@media(max-width:760px){
+.frame{max-width:535px;width:90%}header{padding:15px 0}.logo{font-size:1.27rem;gap:.35rem}.logo img{width:34px;height:34px}header .store{font-size:.9rem;padding:10px 13px;gap:.35em;min-height:44px}
+.stage{display:block;padding:29px 0 38px}h1{font-size:clamp(2rem,9.1vw,3.6rem);width:76%}.still{height:auto;width:27%;position:absolute;right:0;top:0;aspect-ratio:1;margin:0}.cup{left:0;bottom:8%;max-width:100%;height:auto}.bubble,.table{display:none}
+.intro p{font-size:1.05rem;max-width:none;margin:15px 0 21px;line-height:1.42}.demo{border-radius:24px;padding:22px 21px 13px;box-shadow:0 7px 0 #e3e0d4}.steps{margin:13px 0 21px}.demo h2{margin-bottom:17px;font-size:1.75rem}.pick{min-height:52px;padding:12px 15px}.pick+.pick{margin-top:9px}.ctrl{margin-top:9px}.pitch{display:block;padding:28px 0}.buy{margin-top:22px}.bar{font-size:.93rem}
+}
+@media(max-width:365px){.frame{width:92%}.logo{font-size:1.13rem}.logo img{width:30px;height:30px}header .store{font-size:.84rem;padding:8px 10px}header{gap:5px}.stage{padding-top:21px}.demo{padding:18px 16px 10px}h1{font-size:9.3vw}.pick{font-size:1rem}.intro p{font-size:1rem}.ctrl span{font-size:.875rem}}
+@media(max-width:310px){header{flex-wrap:wrap}.still{display:none}h1{width:auto;font-size:1.85rem}}
+@media(forced-colors:active){button,.demo,.steps i{border:1px solid ButtonText}.steps .current{border:3px solid Highlight}}
+@media(max-width:365px) and (max-height:625px){.intro p{margin:10px 0 16px}.steps{margin:9px 0 12px}.demo h2{margin-bottom:12px;font-size:1.5rem}.stage{padding-top:15px}header{padding:10px 0}.pick{min-height:48px;padding:10px 13px}}
+@media(min-width:761px) and (max-width:940px){.bubble{font-size:1rem;left:54%}}
+</style>
+</head>
+<body>
+<div class="frame">
+<header>
+  <a class="logo" href="https://fierybeestudios.com/#phrasefin"><img src="fin.png" width="48" height="48" alt="">Phrasefin</a>
+  <a class="store" href="https://apps.apple.com/gb/app/phrasefin-conversation-cards/id6852783928">App Store · £3.99 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+</header>
+<main>
+  <div class="stage">
+    <div class="intro">
+      <h1>A latte, please. <em>What’s next?</em></h1>
+      <p>Practise three follow-up questions. Pick your replies to make a free card you can show at the counter.</p>
+      <div class="still" aria-hidden="true"><div class="table"></div><img class="cup" src="cup.webp" width="225" height="193" alt=""><div class="bubble">What size?</div></div>
+    </div>
+    <section class="demo" aria-label="Practise ordering a latte">
+      <div class="bar">
+        <span><svg aria-hidden="true" viewBox="0 0 26 26"><path d="M3 10h16v4a7 7 0 0 1-7 7h-2a7 7 0 0 1-7-7zM19 11h2a3 3 0 1 1 0 6h-2M2 24h19M7 7c2-2-2-3 0-5m5 5c2-2-2-3 0-5m5 5c2-2-2-3 0-5"/></svg>Café practice</span>
+        <span id="progress">1 of 3</span>
+      </div>
+      <div class="steps" aria-hidden="true"><i class="current"></i><i></i><i></i></div>
+      <div id="choices"></div>
+      <noscript><p>Turn on JavaScript to make a card, or show this example.</p><br><p class="order">Could I have a medium latte with oat milk to take away, please?</p></noscript>
+    </section>
+  </div>
+  <section class="pitch" aria-labelledby="more">
+    <div><h2 id="more">Beyond the coffee shop</h2>
+      <p>This is a web sample. In Phrasefin for iPhone, you can practise 12 everyday conversations or write your own. Show one reply at a time, flip it across the table or have your iPhone speak it aloud. It works offline with an installed voice.</p>
+    </div>
+    <div class="buy"><a class="store" href="https://apps.apple.com/gb/app/phrasefin-conversation-cards/id6852783928">Get Phrasefin for £3.99 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><p>One purchase · iOS 17+ · UK</p></div>
+  </section>
+</main>
+<footer><span>Your choices stay on this page. No tracking or sign-in.</span>
+<div><a href="https://fierybeestudios.com/phrasefin.html#support">Support</a><a href="https://fierybeestudios.com/phrasefin.html#privacy">Privacy</a><a href="https://fierybeestudios.com/">FieryBee Studios</a></div>
+</footer>
+</div>
+<dialog aria-label="Show your order" id="display">
+ <div class="big"><p id="message"></p>
+ <div class="tools">
+ <button type="button" id="flip" class="action" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 10a8 8 0 0115-2l2 2m0-5v5h-5M20 14a8 8 0 01-15 2l-2-2m0 5v-5h5"/></svg>Flip</button>
+ <button type="button" id="done" class="action">Done</button>
+ </div></div>
+</dialog>
+<script>
+'use strict';
+const questions = [
+ ['What size?', ['Small, please.', 'Medium, please.', 'Large, please.'], ['small','medium','large']],
+ ['To have here or take away?', ['To have here, please.', 'To take away, please.'], ['to have here','to take away']],
+ ['What kind of milk?', ['Whole milk, please.', 'Semi-skimmed, please.', 'Oat milk, please.'], ['whole milk','semi-skimmed milk','oat milk']]
+];
+const byId = id => document.getElementById(id);
+const steps = document.querySelectorAll('.steps i');
+const demo = document.querySelector('.demo');
+const area = byId('choices'), screenCard = byId('display'), words = byId('message');
+const arrow = '<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>';
+let answers = [], current = 0;
+function order(){
+  const [size,where,milk] = answers.map((answer,i)=>questions[i][2][answer]);
+  return 'Could I have a '+size+' latte with '+milk+' '+where+', please?';
+}
+function draw(focus){
+  const finished = current === questions.length;
+  const progress = finished ? 'Ready' : (current+1)+' of 3';
+  byId('progress').textContent = progress;
+  document.querySelector('.bubble').textContent = ['What size?', 'Staying in?', 'Which milk?', 'Thank you!'][current];
+  steps.forEach((s,i)=>s.className = i<current?'done':i===current?'current':'');
+  const title = finished ? 'Your café card' : questions[current][0];
+  let html = '<h2 id="question" tabindex="-1" aria-label="'+progress+'. '+title+'">'+title+'</h2>';
+  if (finished){
+    html += '<p class="order">'+order()+'</p><button type="button" class="pick" id="show">Show in large print '+arrow+'</button>';
+  } else {
+    questions[current][1].forEach((reply,i)=>{
+      const selected=answers[current]===i;
+      html+='<button type="button" class="pick'+(selected?' selected':'')+'" data-answer="'+i+'"'+(selected?' aria-current="true"':'')+'>'+reply+arrow+'</button>';
+    });
+  }
+  html+='<div class="ctrl">'+(current?'<button type="button" id="back"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-9-7-7 7 7 7"/></svg>Back</button><button type="button" id="reset">Start again</button>':'<span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M11 4 6 9H3v6h3l5 5zM16 9l6 6m0-6-6 6"/></svg>No sound. Take your time.</span>')+'</div>';
+  area.innerHTML=html;
+  if(focus){
+    byId('question').focus({preventScroll:true});
+    const rect=demo.getBoundingClientRect();
+    if(rect.top<0 || rect.bottom>innerHeight)demo.scrollIntoView({block:'start'});
+  }
+}
+area.addEventListener('click',event=>{
+  const b=event.target.closest('button');
+  if(!b)return;
+  if(b.id==='show'){
+    words.textContent=order();
+    words.classList.remove('turned');
+    byId('flip').setAttribute('aria-pressed','false');
+    screenCard.showModal();
+    return;
+  }
+  if(b.id==='reset'){answers=[];current=0;}
+  else if(b.id==='back'){current=Math.max(0,current-1);}
+  else if(b.hasAttribute('data-answer')){answers[current++]=Number(b.dataset.answer);}
+  else return;
+  draw(true);
+});
+byId('flip').addEventListener('click',()=>{
+  const flipped=words.classList.toggle('turned');
+  byId('flip').setAttribute('aria-pressed',String(flipped));
+});
+byId('done').addEventListener('click',()=>screenCard.close());
+screenCard.addEventListener('close',()=>{if(!screenCard.open){words.textContent='';byId('show')?.focus({preventScroll:true});}});
+draw(false);
+</script>
+</body>
+</html>

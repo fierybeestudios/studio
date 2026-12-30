@@ -308,7 +308,7 @@ h2{font-size:2rem}
     <h2>Inside FieryBee</h2>
     <p>We’re an independent studio in the UK making games and apps for your phone.</p>
     <p>Our ideas often start with a question. What if you could finish the story Grandad keeps leaving untold? What if you could practise the next question at the café, as well as your order?</p>
-    <p>One became a tower defence game. The other became Phrasefin.</p>
+    <p>One became a tower defence game. The other became <a href="/cafe/">Phrasefin</a>.</p>
   </div>
 </section>
 <section class="wrap help" id="support">
@@ -364,7 +364,7 @@ const titles = [
       'Show a message in large type, turn it towards someone across a table or use a voice installed on your iPhone. Keep your own conversations alongside twelve everyday examples.'
     ],
     facts: ['Conversation cards', 'Text to speech', 'Offline use'],
-    screens: ['Choosing a reply','At the counter','Practising a conversation','Pinned favourites','Conversation library','Quick replies'].map((alt,i)=>({src:'phone'+i,alt})), stores: {}
+    screens: ['Choosing a reply','At the counter','Practising a conversation','Pinned favourites','Conversation library','Quick replies'].map((alt,i)=>({src:'phone'+i,alt})), stores: {apple: 'https://apps.apple.com/gb/app/phrasefin-conversation-cards/id6852783928'}
   },
   {
     id: 'practiary', name: 'Practiary', kind: 'app', genre: 'Therapist workspace',
@@ -394,7 +394,7 @@ function links(item) {
     try {
       const url = new URL(href);
       if (url.protocol !== 'https:' || url.hostname !== stores[store][0]) return [];
-      return ['<a class="btn primary" href="'+url.href+'" target="_blank" rel="noopener">'+stores[store][1]+'</a>'];
+      return ['<a class="btn primary" href="'+url.href+'" target="_blank" rel="noopener">'+(item.id==='phrasefin'?'UK App Store · £3.99':stores[store][1])+'</a>'];
     } catch { return []; }
   });
 }
@@ -531,7 +531,7 @@ function showProject(item){
   openPanel(item.name,icon(item.kind)+item.genre+' · '+status(item),
     item.copy.map(p=>'<p>'+p+'</p>').join('')+
     '<div class="tags">'+item.facts.map(f=>'<span>'+f+'</span>').join('')+'</div>'+
-    '<div class="detail-actions">'+links(item).join('')+(item.screens.length?galleryButton:'')+
+    '<div class="detail-actions">'+links(item).join('')+(item.id==='phrasefin'?'<a class="btn ghost" href="/cafe/">Try the café demo</a>':'')+(item.screens.length?galleryButton:'')+
     '<a class="btn ghost" href="mailto:'+email+'?subject='+encodeURIComponent('Enquiry about '+item.name)+'">'+icon('mail')+'Contact studio</a></div>'+extra,banner);
   $('[data-gallery]',panel)?.addEventListener('click',()=>openGallery(item));
 }
